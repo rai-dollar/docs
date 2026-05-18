@@ -11,32 +11,34 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Easy to Use',
+    title: 'Borrow against your collateral',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Open a trove with ETH, wstETH, rETH, WBTC, and other supported
+        collateral. Mint RD, a USD-denominated stablecoin, against it. Repay
+        when you want.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: 'A floating peg, not a fixed one',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        RD is stabilized by a PI controller that nudges <em>par</em> in
+        response to market conditions, and by redemptions that act as a price
+        floor. Shocks are absorbed, not amplified.
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: 'Earn from protocol activity',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Deposit RD into the Stability Pool, stake FEE/FLX, or LP into supported
+        pools to earn a share of protocol fees and emissions.
       </>
     ),
   },
